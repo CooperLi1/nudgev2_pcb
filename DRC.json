@@ -1,0 +1,1588 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2025-11-30T05:21:29-0500",
+    "kicad_version": "9.0.3",
+    "schematic_parity": [],
+    "source": "Nudge.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 35.0,
+                        "y": 29.5
+                    },
+                    "uuid": "b9fda5d6-fe81-4b2d-b19b-bbfb2b5d03a2"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 35.0,
+                        "y": 29.5
+                    },
+                    "uuid": "df598d45-2215-42e5-b2a0-397b11b6d28d"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 35.0,
+                        "y": 29.5
+                    },
+                    "uuid": "b9fda5d6-fe81-4b2d-b19b-bbfb2b5d03a2"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 35.0,
+                        "y": 29.5
+                    },
+                    "uuid": "d6115e96-03b9-4acd-b80e-7e38660c78ae"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 35.0,
+                        "y": 29.5
+                    },
+                    "uuid": "d6115e96-03b9-4acd-b80e-7e38660c78ae"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 35.0,
+                        "y": 29.5
+                    },
+                    "uuid": "df598d45-2215-42e5-b2a0-397b11b6d28d"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 33.5,
+                        "y": 6.5
+                    },
+                    "uuid": "46305658-1d31-40cf-8528-5d2f66192f62"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 33.5,
+                        "y": 6.5
+                    },
+                    "uuid": "e83b12eb-5113-46c9-af29-64b964614ad8"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 33.5,
+                        "y": 6.5
+                    },
+                    "uuid": "21c20ccf-ffc2-4421-8bae-a5c9074e47e2"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 33.5,
+                        "y": 6.5
+                    },
+                    "uuid": "46305658-1d31-40cf-8528-5d2f66192f62"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 33.5,
+                        "y": 6.5
+                    },
+                    "uuid": "21c20ccf-ffc2-4421-8bae-a5c9074e47e2"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 33.5,
+                        "y": 6.5
+                    },
+                    "uuid": "e83b12eb-5113-46c9-af29-64b964614ad8"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 31.0,
+                        "y": 26.0
+                    },
+                    "uuid": "97449ecf-e7d9-4574-968f-2d5d53b65adf"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 31.0,
+                        "y": 26.0
+                    },
+                    "uuid": "b9b65b0e-81bf-45fc-86aa-e0a85e62a1ce"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 31.0,
+                        "y": 26.0
+                    },
+                    "uuid": "b9b65b0e-81bf-45fc-86aa-e0a85e62a1ce"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 31.0,
+                        "y": 26.0
+                    },
+                    "uuid": "f82ce001-5787-4aa2-8bf1-082324f1d390"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 31.0,
+                        "y": 26.0
+                    },
+                    "uuid": "97449ecf-e7d9-4574-968f-2d5d53b65adf"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 31.0,
+                        "y": 26.0
+                    },
+                    "uuid": "f82ce001-5787-4aa2-8bf1-082324f1d390"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 15.0,
+                        "y": 21.5
+                    },
+                    "uuid": "908b2368-c8c3-4811-b5be-6f8abe8c13f3"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 15.0,
+                        "y": 21.5
+                    },
+                    "uuid": "a184890e-84e0-4cbd-ad47-4a4f82e2a321"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 15.0,
+                        "y": 21.5
+                    },
+                    "uuid": "552237e5-5a35-4a0c-94b4-90f17d82d3f0"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 15.0,
+                        "y": 21.5
+                    },
+                    "uuid": "908b2368-c8c3-4811-b5be-6f8abe8c13f3"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 15.0,
+                        "y": 21.5
+                    },
+                    "uuid": "552237e5-5a35-4a0c-94b4-90f17d82d3f0"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 15.0,
+                        "y": 21.5
+                    },
+                    "uuid": "a184890e-84e0-4cbd-ad47-4a4f82e2a321"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 10.0,
+                        "y": 26.0
+                    },
+                    "uuid": "20cc4df2-f25b-4a00-a4aa-6b436f540fd1"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 10.0,
+                        "y": 26.0
+                    },
+                    "uuid": "5f462797-98a0-4086-b332-877abac269b4"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 10.0,
+                        "y": 26.0
+                    },
+                    "uuid": "20cc4df2-f25b-4a00-a4aa-6b436f540fd1"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 10.0,
+                        "y": 26.0
+                    },
+                    "uuid": "bab973ac-c210-4b40-93f8-babc2c054843"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 10.0,
+                        "y": 26.0
+                    },
+                    "uuid": "5f462797-98a0-4086-b332-877abac269b4"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 10.0,
+                        "y": 26.0
+                    },
+                    "uuid": "bab973ac-c210-4b40-93f8-babc2c054843"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 16.5,
+                        "y": 18.5
+                    },
+                    "uuid": "2d3384d5-a801-410b-9dc5-b066d02d65ac"
+                },
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 16.5,
+                        "y": 18.5
+                    },
+                    "uuid": "6bedbff7-d6d6-4864-bed0-ba8fe1240ad5"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 16.5,
+                        "y": 18.5
+                    },
+                    "uuid": "2d3384d5-a801-410b-9dc5-b066d02d65ac"
+                },
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 16.5,
+                        "y": 18.5
+                    },
+                    "uuid": "f8d5f417-57f8-42cc-b4a1-571cd2711fc1"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 16.5,
+                        "y": 18.5
+                    },
+                    "uuid": "6bedbff7-d6d6-4864-bed0-ba8fe1240ad5"
+                },
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 16.5,
+                        "y": 18.5
+                    },
+                    "uuid": "f8d5f417-57f8-42cc-b4a1-571cd2711fc1"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [/IO34] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 19.0,
+                        "y": 17.5
+                    },
+                    "uuid": "339fe71b-476c-4592-b1b0-8de1e0af9204"
+                },
+                {
+                    "description": "Via [/IO34] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 19.0,
+                        "y": 17.5
+                    },
+                    "uuid": "47909d6c-6d34-430f-8d76-1df272a880f9"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [/IO34] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 19.0,
+                        "y": 17.5
+                    },
+                    "uuid": "11875138-4f06-4d12-af75-9654bd5ba721"
+                },
+                {
+                    "description": "Via [/IO34] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 19.0,
+                        "y": 17.5
+                    },
+                    "uuid": "339fe71b-476c-4592-b1b0-8de1e0af9204"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [/IO34] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 19.0,
+                        "y": 17.5
+                    },
+                    "uuid": "11875138-4f06-4d12-af75-9654bd5ba721"
+                },
+                {
+                    "description": "Via [/IO34] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 19.0,
+                        "y": 17.5
+                    },
+                    "uuid": "47909d6c-6d34-430f-8d76-1df272a880f9"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [/IO34] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 7.5,
+                        "y": 4.5
+                    },
+                    "uuid": "ddd18846-d777-4b4c-8061-2f2ff88643a1"
+                },
+                {
+                    "description": "Via [/IO34] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 7.5,
+                        "y": 4.5
+                    },
+                    "uuid": "e88b8f1a-c4a3-455a-82b4-2bf7c310ffe3"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [/IO34] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 7.5,
+                        "y": 4.5
+                    },
+                    "uuid": "633203f4-ed71-4a96-93cc-a88842c2d4a6"
+                },
+                {
+                    "description": "Via [/IO34] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 7.5,
+                        "y": 4.5
+                    },
+                    "uuid": "e88b8f1a-c4a3-455a-82b4-2bf7c310ffe3"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [/IO34] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 7.5,
+                        "y": 4.5
+                    },
+                    "uuid": "633203f4-ed71-4a96-93cc-a88842c2d4a6"
+                },
+                {
+                    "description": "Via [/IO34] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 7.5,
+                        "y": 4.5
+                    },
+                    "uuid": "ddd18846-d777-4b4c-8061-2f2ff88643a1"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [/IO16] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 21.0,
+                        "y": 9.5
+                    },
+                    "uuid": "42e1fe5d-bf97-4d0b-9d41-43d44bc6477f"
+                },
+                {
+                    "description": "Via [/IO16] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 21.0,
+                        "y": 9.5
+                    },
+                    "uuid": "c60302c3-a86f-4735-83cf-839e9427a943"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [/IO16] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 21.0,
+                        "y": 9.5
+                    },
+                    "uuid": "19149ba9-5ba8-44f7-ab1e-c11fc35635c4"
+                },
+                {
+                    "description": "Via [/IO16] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 21.0,
+                        "y": 9.5
+                    },
+                    "uuid": "42e1fe5d-bf97-4d0b-9d41-43d44bc6477f"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [/IO16] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 21.0,
+                        "y": 9.5
+                    },
+                    "uuid": "19149ba9-5ba8-44f7-ab1e-c11fc35635c4"
+                },
+                {
+                    "description": "Via [/IO16] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 21.0,
+                        "y": 9.5
+                    },
+                    "uuid": "c60302c3-a86f-4735-83cf-839e9427a943"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [/IO4] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 23.0,
+                        "y": 13.5
+                    },
+                    "uuid": "583d5358-a48e-43db-82b6-eb721fa41175"
+                },
+                {
+                    "description": "Via [/IO4] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 23.0,
+                        "y": 13.5
+                    },
+                    "uuid": "c13c3c38-67ba-48e6-8bc6-fb10037545b2"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [/IO4] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 23.0,
+                        "y": 13.5
+                    },
+                    "uuid": "a668edcf-a566-41c0-a29f-9532cd51babf"
+                },
+                {
+                    "description": "Via [/IO4] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 23.0,
+                        "y": 13.5
+                    },
+                    "uuid": "c13c3c38-67ba-48e6-8bc6-fb10037545b2"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [/IO4] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 23.0,
+                        "y": 13.5
+                    },
+                    "uuid": "583d5358-a48e-43db-82b6-eb721fa41175"
+                },
+                {
+                    "description": "Via [/IO4] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 23.0,
+                        "y": 13.5
+                    },
+                    "uuid": "a668edcf-a566-41c0-a29f-9532cd51babf"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [/IO17] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 19.5,
+                        "y": 10.5
+                    },
+                    "uuid": "5855bb6d-e686-4a01-aa51-84763e8043f3"
+                },
+                {
+                    "description": "Via [/IO17] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 19.5,
+                        "y": 10.5
+                    },
+                    "uuid": "b515c4e7-2939-4791-9fe2-9ef86c561c27"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [/IO17] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 19.5,
+                        "y": 10.5
+                    },
+                    "uuid": "0c011262-784e-45d3-8942-43b35e8f7372"
+                },
+                {
+                    "description": "Via [/IO17] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 19.5,
+                        "y": 10.5
+                    },
+                    "uuid": "b515c4e7-2939-4791-9fe2-9ef86c561c27"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [/IO17] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 19.5,
+                        "y": 10.5
+                    },
+                    "uuid": "0c011262-784e-45d3-8942-43b35e8f7372"
+                },
+                {
+                    "description": "Via [/IO17] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 19.5,
+                        "y": 10.5
+                    },
+                    "uuid": "5855bb6d-e686-4a01-aa51-84763e8043f3"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [/IO23] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 6.5,
+                        "y": 2.0
+                    },
+                    "uuid": "23d167b1-d9d6-496d-9fe6-9467edfd2fbf"
+                },
+                {
+                    "description": "Via [/IO23] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 6.5,
+                        "y": 2.0
+                    },
+                    "uuid": "b5ccf0af-7262-49f5-a44d-f1acbeca046b"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [/IO23] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 6.5,
+                        "y": 2.0
+                    },
+                    "uuid": "68432c2f-6f5f-44b1-ba0a-001e395ce4dd"
+                },
+                {
+                    "description": "Via [/IO23] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 6.5,
+                        "y": 2.0
+                    },
+                    "uuid": "b5ccf0af-7262-49f5-a44d-f1acbeca046b"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [/IO23] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 6.5,
+                        "y": 2.0
+                    },
+                    "uuid": "23d167b1-d9d6-496d-9fe6-9467edfd2fbf"
+                },
+                {
+                    "description": "Via [/IO23] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 6.5,
+                        "y": 2.0
+                    },
+                    "uuid": "68432c2f-6f5f-44b1-ba0a-001e395ce4dd"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 26.0,
+                        "y": 10.5
+                    },
+                    "uuid": "27e8de61-3935-4765-befa-280d9fda98fc"
+                },
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 26.0,
+                        "y": 10.5
+                    },
+                    "uuid": "c00e6638-21e7-4ca5-a946-6ead91ae4a19"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 26.0,
+                        "y": 10.5
+                    },
+                    "uuid": "27e8de61-3935-4765-befa-280d9fda98fc"
+                },
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 26.0,
+                        "y": 10.5
+                    },
+                    "uuid": "320904ea-6406-4b55-bc23-df6cc6e739e1"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 26.0,
+                        "y": 10.5
+                    },
+                    "uuid": "320904ea-6406-4b55-bc23-df6cc6e739e1"
+                },
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 26.0,
+                        "y": 10.5
+                    },
+                    "uuid": "c00e6638-21e7-4ca5-a946-6ead91ae4a19"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 3.0,
+                        "y": 39.5
+                    },
+                    "uuid": "a2e9aee6-81d1-496f-9021-21c0a23c8340"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 3.0,
+                        "y": 39.5
+                    },
+                    "uuid": "c8217699-4226-4b9d-ad20-8a56a71d64d1"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 3.0,
+                        "y": 39.5
+                    },
+                    "uuid": "21038cd1-6d34-48d5-bf9b-1fca067fb06d"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 3.0,
+                        "y": 39.5
+                    },
+                    "uuid": "c8217699-4226-4b9d-ad20-8a56a71d64d1"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 3.0,
+                        "y": 39.5
+                    },
+                    "uuid": "21038cd1-6d34-48d5-bf9b-1fca067fb06d"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 3.0,
+                        "y": 39.5
+                    },
+                    "uuid": "a2e9aee6-81d1-496f-9021-21c0a23c8340"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 21.0,
+                        "y": 41.0
+                    },
+                    "uuid": "13b00b0c-baa7-4b1e-8765-a8d9456adcbf"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 21.0,
+                        "y": 41.0
+                    },
+                    "uuid": "4dc6d593-eefa-40e7-97cf-1aadfd82aecc"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 21.0,
+                        "y": 41.0
+                    },
+                    "uuid": "13b00b0c-baa7-4b1e-8765-a8d9456adcbf"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 21.0,
+                        "y": 41.0
+                    },
+                    "uuid": "71be20c0-8d10-4274-8344-729f8776357a"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 21.0,
+                        "y": 41.0
+                    },
+                    "uuid": "4dc6d593-eefa-40e7-97cf-1aadfd82aecc"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 21.0,
+                        "y": 41.0
+                    },
+                    "uuid": "71be20c0-8d10-4274-8344-729f8776357a"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 23.5,
+                        "y": 45.5
+                    },
+                    "uuid": "a358f073-7155-46a5-9cda-08ef4b57f439"
+                },
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 23.5,
+                        "y": 45.5
+                    },
+                    "uuid": "b9798f45-d3f5-43fe-87b3-a8eec0f35834"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 23.5,
+                        "y": 45.5
+                    },
+                    "uuid": "23433e1f-9043-45ea-9bfd-69ff437e0e6e"
+                },
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 23.5,
+                        "y": 45.5
+                    },
+                    "uuid": "a358f073-7155-46a5-9cda-08ef4b57f439"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 23.5,
+                        "y": 45.5
+                    },
+                    "uuid": "23433e1f-9043-45ea-9bfd-69ff437e0e6e"
+                },
+                {
+                    "description": "Via [+3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 23.5,
+                        "y": 45.5
+                    },
+                    "uuid": "b9798f45-d3f5-43fe-87b3-a8eec0f35834"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 17.5,
+                        "y": 46.0
+                    },
+                    "uuid": "584a65d5-b56d-4416-883a-fcd8ca8fce01"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 17.5,
+                        "y": 46.0
+                    },
+                    "uuid": "dc5ef37e-1586-4526-8150-9c01ae691b83"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 17.5,
+                        "y": 46.0
+                    },
+                    "uuid": "584a65d5-b56d-4416-883a-fcd8ca8fce01"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 17.5,
+                        "y": 46.0
+                    },
+                    "uuid": "e01071c0-87a1-446c-abb5-c101e67d0c62"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 17.5,
+                        "y": 46.0
+                    },
+                    "uuid": "dc5ef37e-1586-4526-8150-9c01ae691b83"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 17.5,
+                        "y": 46.0
+                    },
+                    "uuid": "e01071c0-87a1-446c-abb5-c101e67d0c62"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Text height out of range (rule 'Silkscreen text' min height 1.0000 mm; actual 0.9449 mm)",
+            "items": [
+                {
+                    "description": "Reference field of J2",
+                    "pos": {
+                        "x": 3.275,
+                        "y": 5.375
+                    },
+                    "uuid": "f8d04760-1af6-45fe-8dce-42d69ba52637"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text thickness out of range (rule 'Silkscreen text' min thickness 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of J4",
+                    "pos": {
+                        "x": 28.0,
+                        "y": 56.5
+                    },
+                    "uuid": "d6269dd6-07bd-43e1-b3b0-27c04a8ca6a4"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "description": "Text thickness out of range (rule 'Silkscreen text' min thickness 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of U4",
+                    "pos": {
+                        "x": 25.0,
+                        "y": 56.0
+                    },
+                    "uuid": "f6ee6239-7602-4a0d-acaa-d2c760d3c5d3"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "description": "Text thickness out of range (rule 'Silkscreen text' min thickness 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Footprint text of U4 (+)",
+                    "pos": {
+                        "x": 34.5,
+                        "y": 57.5
+                    },
+                    "uuid": "057169f9-5e8e-48b3-8eb4-fe240abd0143"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "description": "Text thickness out of range (rule 'Silkscreen text' min thickness 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of J6",
+                    "pos": {
+                        "x": 45.5,
+                        "y": 22.25
+                    },
+                    "uuid": "fa3e778e-0788-4e12-b33b-adcbfdd192ed"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of J1",
+                    "pos": {
+                        "x": 44.6049,
+                        "y": 62.4826
+                    },
+                    "uuid": "c1e2e9ac-e6bf-45e3-90ec-112ce4e8463e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Footprint text of F1 (+)",
+                    "pos": {
+                        "x": 28.0,
+                        "y": 58.0193
+                    },
+                    "uuid": "af1bc62a-1c27-4d2a-a929-6e6fcb1a8d1b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Footprint text of U2 (*)",
+                    "pos": {
+                        "x": 20.948999,
+                        "y": 51.754
+                    },
+                    "uuid": "319d3621-f8b1-4c47-967c-b27771123d29"
+                },
+                {
+                    "description": "Footprint text of U2 (*)",
+                    "pos": {
+                        "x": 20.948999,
+                        "y": 51.754
+                    },
+                    "uuid": "d5fae69d-7030-4b74-90f0-dcf9751990fd"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Reference field of F1",
+                    "pos": {
+                        "x": 28.0,
+                        "y": 56.0
+                    },
+                    "uuid": "a7e9421d-e8d7-4ca1-a2a0-0646ece108d7"
+                },
+                {
+                    "description": "Reference field of J4",
+                    "pos": {
+                        "x": 28.0,
+                        "y": 56.5
+                    },
+                    "uuid": "d6269dd6-07bd-43e1-b3b0-27c04a8ca6a4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Footprint text of U1 (*)",
+                    "pos": {
+                        "x": 7.87886,
+                        "y": 34.3843
+                    },
+                    "uuid": "17029bc3-1c78-472c-8ddc-5589e3fc74ae"
+                },
+                {
+                    "description": "Footprint text of U1 (*)",
+                    "pos": {
+                        "x": 7.87886,
+                        "y": 34.3843
+                    },
+                    "uuid": "fb5a864b-f7cb-4993-b6fb-9828d2cbc677"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Circle of MOSFET1 on F.Silkscreen",
+                    "pos": {
+                        "x": 37.316401,
+                        "y": 23.7794
+                    },
+                    "uuid": "21d1956d-b306-4ca6-b6ec-29bb93816c64"
+                },
+                {
+                    "description": "Reference field of R6",
+                    "pos": {
+                        "x": 37.15,
+                        "y": 22.9125
+                    },
+                    "uuid": "847cc40a-0361-42fd-8a4f-0d9adf4dbe46"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (Pad to Silkscreen clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Footprint text of F1 (+)",
+                    "pos": {
+                        "x": 28.0,
+                        "y": 58.0193
+                    },
+                    "uuid": "af1bc62a-1c27-4d2a-a929-6e6fcb1a8d1b"
+                },
+                {
+                    "description": "Pad 1 [Net-(U4-Out+)] of F1 on F.Cu",
+                    "pos": {
+                        "x": 28.0,
+                        "y": 57.7653
+                    },
+                    "uuid": "f7e659dd-45aa-40d7-817b-28d03c866afd"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (Pad to Silkscreen clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of J1",
+                    "pos": {
+                        "x": 44.6049,
+                        "y": 62.4826
+                    },
+                    "uuid": "c1e2e9ac-e6bf-45e3-90ec-112ce4e8463e"
+                },
+                {
+                    "description": "PTH pad 1 [Net-(U4-B+)] of J1",
+                    "pos": {
+                        "x": 43.6049,
+                        "y": 62.4826
+                    },
+                    "uuid": "9ede460e-5e37-47a8-ba6b-5ba19b1205c6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (Pad to Silkscreen clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of J1",
+                    "pos": {
+                        "x": 44.6049,
+                        "y": 62.4826
+                    },
+                    "uuid": "c1e2e9ac-e6bf-45e3-90ec-112ce4e8463e"
+                },
+                {
+                    "description": "PTH pad 2 [Net-(U4-B-)] of J1",
+                    "pos": {
+                        "x": 45.604901,
+                        "y": 62.4826
+                    },
+                    "uuid": "6080439d-97c1-4a6b-9d64-9c4d57737423"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (Pad to Silkscreen clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Rectangle of U4 on F.Silkscreen",
+                    "pos": {
+                        "x": 31.65,
+                        "y": 57.85
+                    },
+                    "uuid": "ff7a8f39-af65-4540-8d3a-95eb87e81a2d"
+                },
+                {
+                    "description": "PTH pad S1 [<no net>] of U4",
+                    "pos": {
+                        "x": 46.5,
+                        "y": 57.0
+                    },
+                    "uuid": "d20fd03d-0f12-4bb4-95c5-96dab2171fd6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (Pad to Silkscreen clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Rectangle of U4 on F.Silkscreen",
+                    "pos": {
+                        "x": 31.65,
+                        "y": 57.85
+                    },
+                    "uuid": "ff7a8f39-af65-4540-8d3a-95eb87e81a2d"
+                },
+                {
+                    "description": "PTH pad 1 [Net-(U4-B+)] of U4",
+                    "pos": {
+                        "x": 32.5,
+                        "y": 57.0
+                    },
+                    "uuid": "2a996be4-bf89-45b9-8b27-8f3d48a41846"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (Pad to Silkscreen clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Rectangle of U4 on F.Silkscreen",
+                    "pos": {
+                        "x": 31.65,
+                        "y": 57.85
+                    },
+                    "uuid": "ff7a8f39-af65-4540-8d3a-95eb87e81a2d"
+                },
+                {
+                    "description": "PTH pad S2 [<no net>] of U4",
+                    "pos": {
+                        "x": 46.5,
+                        "y": 44.7
+                    },
+                    "uuid": "745b8d22-d841-4159-b0c9-018c403924fd"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (Pad to Silkscreen clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Rectangle of U4 on F.Silkscreen",
+                    "pos": {
+                        "x": 31.65,
+                        "y": 57.85
+                    },
+                    "uuid": "ff7a8f39-af65-4540-8d3a-95eb87e81a2d"
+                },
+                {
+                    "description": "PTH pad 4 [GND] of U4",
+                    "pos": {
+                        "x": 32.5,
+                        "y": 44.7
+                    },
+                    "uuid": "f9028b86-e1e8-42cc-af21-4f3dda63727e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (Pad to Silkscreen clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Rectangle of U4 on F.Silkscreen",
+                    "pos": {
+                        "x": 31.65,
+                        "y": 57.85
+                    },
+                    "uuid": "ff7a8f39-af65-4540-8d3a-95eb87e81a2d"
+                },
+                {
+                    "description": "PTH pad 3 [Net-(U4-B-)] of U4",
+                    "pos": {
+                        "x": 32.5,
+                        "y": 47.24
+                    },
+                    "uuid": "f17c8f47-9fe3-444c-bc72-9e57e7df0080"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap (Pad to Silkscreen clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Rectangle of U4 on F.Silkscreen",
+                    "pos": {
+                        "x": 31.65,
+                        "y": 57.85
+                    },
+                    "uuid": "ff7a8f39-af65-4540-8d3a-95eb87e81a2d"
+                },
+                {
+                    "description": "PTH pad 2 [Net-(U4-Out+)] of U4",
+                    "pos": {
+                        "x": 32.5,
+                        "y": 54.46
+                    },
+                    "uuid": "6d72a688-a00d-49a9-a17d-6d4fa89e4154"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        }
+    ]
+}
